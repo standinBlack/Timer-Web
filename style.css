@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: #0f172a;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+/* Main Container */
+.container {
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+}
+
+/* Timer Card */
+.timer-box {
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* Timer Display */
+#display {
+  font-size: 4rem;
+  margin-bottom: 25px;
+  letter-spacing: 3px;
+}
+
+/* Buttons Container */
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+
+/* General Button Styling */
+button {
+  flex: 1;
+
+  padding: 15px;
+
+  border: none;
+  border-radius: 10px;
+
+  font-size: 1.2rem;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+/* Hover Effect */
+button:hover {
+  opacity: 0.8;
+}
+
+/* Click Effect */
+button:active {
+  transform: scale(0.95);
+}
+
+/* Start Button */
+#startBtn {
+  background: #22c55e;
+  color: white;
+}
+
+/* Stop Button */
+#stopBtn {
+  background: #ef4444;
+  color: white;
+}
+
+/* Reset Button */
+#resetBtn {
+  background: #3b82f6;
+  color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 500px) {
+
+  #display {
+    font-size: 3rem;
+  }
+
+  button {
+    padding: 12px;
+  }
+
+}
